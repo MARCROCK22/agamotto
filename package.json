@@ -1,0 +1,24 @@
+{
+  "name": "agamotto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Discord bot that opens a forum thread and a webhook for every repository a GitHub user creates",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "veslint .",
+    "lint:fix": "veslint . --fix"
+  },
+  "dependencies": {
+    "seyfert": "^6.2.1"
+  },
+  "devDependencies": {
+    "@marcrock22/eslintcf": "^0.0.3",
+    "@marcrock22/veslint": "^0.54.0",
+    "@types/bun": "^1.5.0",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3"
+  }
+}
